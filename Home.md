@@ -1,6 +1,6 @@
 # Welcome to the PulseDeck Wiki
 
-**PulseDeck** is a fast, dark-first desktop music player for **Windows** and **macOS** built around a local SQLite library, non-blocking background DSP audio analysis, synced lyrics, a built-in metadata editor, automatic GitHub updates, and a full **Dual-Deck DJ Booth** with optional **Auto-Mix** harmonic transitions.
+**PulseDeck** is a fast, dark-first desktop music player for **Windows**, **macOS**, and **Linux** built around a local SQLite library, non-blocking background DSP audio analysis, synced lyrics, a built-in metadata editor, automatic GitHub updates, and a full **Dual-Deck DJ Booth** with optional **Auto-Mix** harmonic transitions.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/davide108/pulsedeck/main/docs/screenshots/library.png" alt="PulseDeck Library View" width="900" />
@@ -15,7 +15,7 @@
 - **Zero-Wait Background Audio Analysis:** Automatically detects **BPM**, **Musical & Camelot Key (`1A–12B`)**, **ReplayGain loudness normalization**, **Energy score**, **200-bar clickable waveforms**, and **intro/outro silence cues**.
 - **Synced & Static Lyrics (`L`):** Resolves cached lyrics, local `.lrc`/`.txt` sidecars, embedded audio tags, and **LRCLIB** (prioritizing time-synced karaoke lyrics), with click-to-seek and persistent per-track timing offsets.
 - **Track Info & Tag Editor (`I`):** Inspect codec, bitrate, sample rate, and channel layout, or edit metadata and cover artwork directly inside PulseDeck with rescan protection.
-- **Automatic Updates:** Check for new GitHub releases directly in **Settings → Software Updates** (with silent background update & restart-to-install on Windows installers).
+- **Automatic Updates:** Check for new GitHub releases directly in **Settings → Software Updates** (with automatic in-app download & restart-to-install on Windows installer and Linux AppImage builds, plus one-click downloads for macOS, `.deb`/`.rpm`, and Windows portable).
 
 ---
 
@@ -24,7 +24,7 @@
 ### Getting Started
 | Page | What You'll Find |
 |---|---|
-| **[Installation & Updates](Installation-and-Updates)** | Windows NSIS & Portable installers, macOS Apple Silicon & Intel `.dmg` packages, SmartScreen/Gatekeeper steps, in-app GitHub auto-updates, and local storage paths. |
+| **[Installation & Updates](Installation-and-Updates)** | Windows NSIS & Portable installers, macOS Apple Silicon & Intel `.dmg` packages, Linux `.AppImage`/`.deb`/`.rpm` packages, SmartScreen/Gatekeeper steps, in-app GitHub auto-updates, and local storage paths. |
 | **[Music Library & Playback](Music-Library-and-Playback)** | Adding watched folders, supported audio formats, instant search & filters, Smart Views, Playlists, sequential/shuffle/repeat playback, and Mini-Player mode. |
 
 ### Mixing & Audio Engine
@@ -42,4 +42,4 @@
 | Page | What You'll Find |
 |---|---|
 | **[Settings & Shortcuts](Settings-and-Shortcuts)** | Every section inside Settings (`Ctrl+,` / `⌘+,`), accent color presets, dynamic album-art theming, and the complete keyboard & media shortcut table. |
-| **[Troubleshooting & FAQ](Troubleshooting-and-FAQ)** | Solutions for Windows SmartScreen, macOS Gatekeeper, missing tracks, restoring file tags, lyrics sync timing, and updating older builds. |
+| **[Troubleshooting & FAQ](Troubleshooting-and-FAQ)** | Solutions for Windows SmartScreen, macOS Gatekeeper, Linux AppImage (`libfuse2` / `--no-sandbox`), missing tracks, restoring file tags, lyrics sync timing, and updating older builds. |

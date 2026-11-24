@@ -15,6 +15,34 @@ Because macOS builds are currently unsigned and not notarized with an Apple Deve
 
 ---
 
+### Linux AppImage won't launch (`libfuse2` or sandbox error)
+1. **Mark the AppImage executable first:**
+   ```bash
+   chmod +x PulseDeck-1.3.0-linux-x86_64.AppImage
+   ./PulseDeck-1.3.0-linux-x86_64.AppImage
+   ```
+2. **Missing FUSE 2 (`dlopen(): error loading libfuse.so.2`) on Ubuntu 24.04+ / Debian:**
+   - Install FUSE 2:
+     ```bash
+     # Ubuntu 24.04+
+     sudo apt install libfuse2t64
+
+     # Ubuntu 22.04 / Debian
+     sudo apt install libfuse2
+     ```
+   - Or launch without FUSE by extracting on the fly:
+     ```bash
+     ./PulseDeck-1.3.0-linux-x86_64.AppImage --appimage-extract-and-run
+     ```
+3. **Sandbox / SUID / AppArmor error (`The SUID sandbox helper binary was found...` or user namespaces restricted):**
+   - Launch with `--no-sandbox`:
+     ```bash
+     ./PulseDeck-1.3.0-linux-x86_64.AppImage --no-sandbox
+     ```
+   - Alternatively, install the native **`.deb`** package on Ubuntu 24.04+ (`sudo apt install ./PulseDeck-1.3.0-linux-*.deb`), which registers the Electron AppArmor profile automatically.
+
+---
+
 ### Why do songs automatically crossfade—or why did they stop crossfading?
 Check the **Auto-Mix** button (`D`) on the bottom-right player bar (and the status badge at the top of Settings):
 - **Auto-Mix OFF (default):** Normal sequential playback one track after another (`Shuffle` and `Repeat` work normally).
@@ -23,9 +51,9 @@ Check the **Auto-Mix** button (`D`) on the bottom-right player bar (and the stat
 ---
 
 ### How do I update PulseDeck?
-- **Windows Installer (`PulseDeck-Setup-*.exe`, v1.1.1+):** Open **Settings → Software Updates** and click **Check for Updates**. When a new version appears, click **Download & Install**, then **Restart & Install**.
-- **If upgrading from `v1.0.0` or `v1.1.0`:** Run **`PulseDeck-Setup-1.2.0.exe`** once from [Releases](https://github.com/davide108/pulsedeck/releases/latest) to install the working in-app updater; all future releases update directly inside Settings.
-- **macOS & Portable builds:** Click **Check for Updates** in Settings, then click **Download Update** to grab the matching `.dmg` or `-portable.exe` from GitHub. Your library database and playlists remain intact across upgrades.
+- **Windows Installer (`PulseDeck-Setup-*.exe`, v1.1.1+) & Linux AppImage (`PulseDeck-*-linux-*.AppImage`, v1.3.0+):** Open **Settings → Software Updates** and click **Check for Updates**. When a new version appears, click **Download & Install**, then **Restart & Install**.
+- **If upgrading from Windows `v1.0.0` or `v1.1.0`:** Run **`PulseDeck-Setup-1.3.0.exe`** once from [Releases](https://github.com/davide108/pulsedeck/releases/latest) to install the working in-app updater; all future releases update directly inside Settings.
+- **macOS, Windows Portable, and Linux `.deb` / `.rpm` builds:** Click **Check for Updates** in Settings, then click **Download Update** to grab the matching package from GitHub. Your library database and playlists remain intact across upgrades.
 
 ---
 
