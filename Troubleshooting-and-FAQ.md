@@ -72,3 +72,10 @@ If files were moved or renamed outside PulseDeck:
 ### How do I revert custom metadata or lyrics timing?
 - **Metadata:** Open **Track Info (`I`)** on the track and click **Reload File Tags** to discard custom overrides (`metadata_edited_at`) and re-import the embedded tags from disk.
 - **Lyrics Timing / Wrong Lyrics Match:** Open **Lyrics (`L`)**, use **`-0.5s` / `+0.5s`** (or **`0s`** reset) at the bottom bar to adjust sync offset, or click **Custom Search** / **Import .lrc / .txt** / **Paste / Edit** to replace the cached lyrics.
+
+---
+
+### PulseDeck feels sluggish or uses too much GPU/RAM on an older PC or large library
+1. **Enable Performance / Reduced Effects Mode:** Open **Settings (`Ctrl+,` / `⌘+,`) → Appearance & Interface** and enable **Performance / Reduced Effects Mode**. This replaces expensive `backdrop-filter` glass blur with solid surfaces, disables ambient glow gradients and pulse animations, skips dynamic theme interpolation loops, and caps the spectrum visualizer to ~30 fps.
+2. **Automatic Large-Library & Memory Optimizations:** PulseDeck virtualizes Track, Album, and Artist lists, lazy-loads secondary views and overlays on demand, loads waveform peak arrays lazily for the active track instead of the whole library, deduplicates and caps cached cover art at 640px JPEG, throttles background UI telemetry updates, and disposes background DSP analyzer workers after 20 seconds of idle time.
+3. **Pause Background Analysis Temporarily:** When importing a very large music collection, you can pause background BPM/key/waveform analysis anytime in **Settings → Library & Background DSP Analyzer → Pause DSP** and resume later.

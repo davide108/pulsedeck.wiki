@@ -42,6 +42,7 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
      - **Violet Glow** (`#A855F7` / `#EC4899`)
    - **Show Intro / Outro Cue Markers on Waveforms** toggle
    - **Compact Sidebar** (icon-only collapsible sidebar)
+   - **Performance / Reduced Effects Mode** — replaces `backdrop-filter` glass blur with solid dark surfaces, disables ambient radial gradients, glow shadows, and pulse animations, bypasses dynamic color interpolation loops, and caps the spectrum visualizer to ~30 fps for smoother performance on low-end PCs (PulseDeck also respects OS `prefers-reduced-motion`)
 7. **Keyboard Shortcuts & Reset**
    - Complete on-screen shortcut cheat sheet plus **Reset All Settings** (resets preferences to defaults while preserving your music folders, playlists, play history, and lyrics).
 
