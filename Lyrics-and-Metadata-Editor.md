@@ -19,7 +19,7 @@ For each track, `lyricsService` resolves lyrics in this strict order—**always 
 1. **SQLite Cache (`track_lyrics`)** — Instant load on repeat plays.
 2. **Local Sidecar Files** — Checks `<track>.lrc` and `<track>.txt` alongside the audio file in the same folder.
 3. **Embedded Audio Tags** — Reads synced (`SYLT`) or unsynced (`USLT` / Vorbis / MP4) lyrics embedded directly inside the file.
-4. **Online Lookup via LRCLIB** — If **Auto-Fetch Lyrics Online (LRCLIB)** is enabled in Settings, queries `lrclib.net/api/get` followed by `/api/search` with smart title/artist token scoring and duration tolerance matching.
+4. **Online Lookup via LRCLIB** — If **Auto-Fetch Lyrics Online (LRCLIB)** is enabled in Settings, queries `lrclib.net/api/get` followed by `/api/search` with smart title/artist token scoring and duration tolerance matching (falling back to the primary artist if a comma-separated collaboration returns no `/api/search` matches).
 
 ### Interactive Controls
 - **Click-to-Seek:** In synced mode, clicking any lyric line jumps playback straight to that timestamp.
@@ -43,7 +43,7 @@ Open Track Info for any track via:
 
 ### Editable Metadata Fields & Rescan Protection
 Edit and save any of the following directly into PulseDeck's library database:
-- **Title**, **Artist**, **Album**, **Album Artist**, **Genre**, **Year**, **Track #**
+- **Title**, **Artist** (separate multiple artists with commas to preview parsed artist pills and group each artist individually in the **Artists** view), **Album**, **Album Artist**, **Genre**, **Year**, **Track #**
 - **BPM** and **Musical / Camelot Key** (entering either musical key like `F#m` or Camelot key like `11A` automatically normalizes and synchronizes both)
 - **Custom Cover Artwork:** Click **Change Cover** on the album art preview to pick any `.png`, `.jpg`, `.jpeg`, or `.webp` image (`<= 20 MB`, cached safely under `userData/artwork/`).
 

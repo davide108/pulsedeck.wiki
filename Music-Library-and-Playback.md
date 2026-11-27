@@ -34,7 +34,7 @@ You can also toggle individual watched folders **Active / Disabled** in **Manage
 ## Browsing, Filtering & Smart Views
 
 - **Tracks View:** Sortable, virtualized library table showing cover art, Title, Artist, Album, Genre, BPM, Camelot Key badge, Energy meter, and Duration.
-- **Albums & Artists Views:** Grid and artist-grouped browsers for exploring your collection visually.
+- **Albums & Artists Views:** Grid and artist-grouped browsers for exploring your collection visually. Comma-separated **Artist** tags (e.g. `Artist A, Artist B`) and multi-value audio tags are automatically split into individual artists and merged case-insensitively (while preserving comma-containing names like `Tyler, The Creator` and `Earth, Wind & Fire`), so collaborations appear under each artist.
 - **Instant Multi-Criteria Filter Bar:**
   - Press `F` or `Ctrl + F` (`⌘ + F` on macOS) to focus search across Title, Artist, Album, and Genre.
   - Filter simultaneously by **Genre**, **Musical / Camelot Key**, **BPM Range (min–max)**, and **Source Folder**.
