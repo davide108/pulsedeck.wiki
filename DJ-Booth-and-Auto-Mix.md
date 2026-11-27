@@ -28,6 +28,8 @@ The right-hand panel in the DJ Booth has two tabs:
 ### Drag & Drop onto Decks
 Grab any track row from either **`Up Next`** or **`Library`** and drop it directly onto **Deck A** or **Deck B**. Dropping a track loads and decodes it onto that deck immediately without interrupting playback on the opposite deck.
 
+> **Note:** While the **Up Next** / **Library** sidepanel also appears in the **Now Playing / Lyrics** overlay for queue management (`+ Queue`, lock, reorder, and reroll), the **`A` / `B` deck buttons and drag-to-deck controls** are shown **only inside the DJ Booth tab**.
+
 ---
 
 ## Per-Deck DJ Controls (Deck A & Deck B)
