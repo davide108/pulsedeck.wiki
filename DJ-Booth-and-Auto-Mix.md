@@ -18,7 +18,7 @@ Access **DJ Booth** directly from the **DJ Engine → DJ Booth** item in the lef
 
 The right-hand panel in the DJ Booth has two tabs:
 
-1. **`Up Next`** — Shows the upcoming harmonic Auto-Mix queue, anchor track, lock/reorder/reroll/remove buttons, and source scope (**Library**, **Folder**, or **Playlist**).
+1. **`Up Next`** — Shows the upcoming harmonic Auto-Mix queue, anchor track, lock/reorder/reroll/remove buttons, and source scope (**Library**, **Liked**, **Folder**, or **Playlist**).
 2. **`Library`** — Displays your **entire music library** right inside the DJ Booth with:
    - Instant multi-token **Search** (matches Title, Artist, Album, Genre, BPM, and Camelot Key).
    - Quick **Sort** (`Title`, `BPM`, `Key`, `Energy`, `Recently Added`) with ascending/descending toggle.
@@ -62,7 +62,7 @@ At the bottom of the DJ Booth:
 
 ## How Auto-Mix Harmonic Scoring Works
 
-Toggle **Auto-Mix** anytime via the **`D`** shortcut, the bottom bar **Auto-Mix** pill, or inside the DJ Booth / Settings. When enabled, PulseDeck evaluates candidates from your chosen scope (**Library**, **Folder**, or **Playlist**) and ranks upcoming tracks across four factors:
+Toggle **Auto-Mix** anytime via the **`D`** shortcut, the bottom bar **Auto-Mix** pill, or inside the DJ Booth / Settings. When enabled, PulseDeck evaluates candidates from your chosen scope (**Library**, **Liked**, **Folder**, or **Playlist**) and ranks upcoming tracks across four factors:
 
 | Factor | How It Scores Candidates |
 |---|---|

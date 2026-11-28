@@ -39,6 +39,7 @@ You can also toggle individual watched folders **Active / Disabled** in **Manage
   - Press `F` or `Ctrl + F` (`⌘ + F` on macOS) to focus search across Title, Artist, Album, and Genre.
   - Filter simultaneously by **Genre**, **Musical / Camelot Key**, **BPM Range (min–max)**, and **Source Folder**.
 - **Smart Views:**
+  - **Liked Songs** (`H`) — Your favorite tracks saved via the Heart (`♥`) button (available on every track row, Player Bar, Now Playing overlay, Mini-Player, and right-click menu) or by pressing `H` while listening, ordered newest-liked first with a one-click **Auto-DJ Liked** option.
   - **Recently Added** — Newly indexed tracks sorted by import time.
   - **Most Played** — Top tracks ordered by recorded play count.
   - **High Energy** — Tracks scoring high on DSP loudness + rhythmic punch (`energy >= 0.65`).

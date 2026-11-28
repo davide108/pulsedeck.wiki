@@ -19,7 +19,7 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
    - **Transition Style** (`Equal-Power`, `Bass-Swap`, `Quick Cut`)
    - **Mix Length** (`Seconds: 4s–16s` or `Bars (BPM): 4 / 8 / 16`)
    - **Tempo Matching** (`±6%` toggle)
-   - **Auto-Mix Source Scope** (`Library`, `Folder`, or `Playlist`)
+   - **Auto-Mix Source Scope** (`Library`, `Liked`, `Folder`, or `Playlist`)
    - **Manual Override Crossfade Speed** (crossfade time when clicking a new song mid-mix)
    - **Early Skip Learning Threshold** (`10s`, `15s`, `20s`, or `30s`)
 4. **Audio Output & DSP**
@@ -56,6 +56,7 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
 | `S` | Toggle Shuffle (Random Order) |
 | `R` | Cycle Repeat (`Off` → `Repeat All` → `Repeat One`) |
 | `D` | Toggle Auto-Mix |
+| `H` | Like / Unlike active track |
 | `M` | Mute / Unmute audio |
 | `←` / `→` | Seek backward / forward (`Shift + ← / →` seeks `3x` farther) |
 | `↑` / `↓` | Volume up / down (`±5%`) |
