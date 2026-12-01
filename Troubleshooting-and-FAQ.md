@@ -79,3 +79,10 @@ If files were moved or renamed outside PulseDeck:
 1. **Enable Performance / Reduced Effects Mode:** Open **Settings (`Ctrl+,` / `⌘+,`) → Appearance & Interface** and enable **Performance / Reduced Effects Mode**. This replaces expensive `backdrop-filter` glass blur with solid surfaces, disables ambient glow gradients and pulse animations, skips dynamic theme interpolation loops, and caps the spectrum visualizer to ~30 fps.
 2. **Automatic Large-Library & Memory Optimizations:** PulseDeck virtualizes Track, Album, and Artist lists, lazy-loads secondary views and overlays on demand, loads waveform peak arrays lazily for the active track instead of the whole library, deduplicates and caps cached cover art at 640px JPEG, throttles background UI telemetry updates, and disposes background DSP analyzer workers after 20 seconds of idle time.
 3. **Pause Background Analysis Temporarily:** When importing a very large music collection, you can pause background BPM/key/waveform analysis anytime in **Settings → Library & Background DSP Analyzer → Pause DSP** and resume later.
+
+---
+
+## Party Mode: Phone Can't Connect or Chrome Loops to App Settings
+
+1. **Windows Network Profile (`Public` vs `Private`):** If your PC's Wi-Fi or Ethernet is set to **Public**, Windows Defender Firewall blocks incoming LAN connections to port `4545`. Switch your network profile to **Private** in **Windows Settings → Network & internet** and allow PulseDeck in Windows Firewall.
+2. **Android Chrome "Local network" Permission Loop:** On recent Android + Chrome versions, scanning a `http://192.168.x.x` QR code may open Chrome's App Info permissions screen even after granting **Local network** access. Force-stop Chrome once and type the `http://192.168.x.x:4545` URL directly in Chrome (or use another browser / disable any active VPN on the phone).

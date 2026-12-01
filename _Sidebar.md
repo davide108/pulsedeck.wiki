@@ -6,6 +6,7 @@
 
 **Mixing & Audio**
 - [DJ Booth & Auto-Mix](DJ-Booth-and-Auto-Mix)
+- [Party Mode (LAN Crowd DJ)](Party-Mode)
 - [Audio Analysis & DSP](Audio-Analysis-and-DSP)
 
 **Tags & Lyrics**

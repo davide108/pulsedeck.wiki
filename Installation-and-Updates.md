@@ -10,8 +10,8 @@ PulseDeck ships prebuilt packages for **Windows (x64)**, **macOS (Apple Silicon 
 
 | File | Type | Best For |
 |---|---|---|
-| **`PulseDeck-Setup-1.3.0.exe`** | Standard NSIS Installer | Most users — creates Start Menu & Desktop shortcuts, registers uninstaller, and supports **automatic in-app updates** from Settings. |
-| **`PulseDeck-1.3.0-portable.exe`** | Portable Executable | Running off a USB drive or without installing to Windows (checks for updates and opens the download link in your browser). |
+| **`PulseDeck-Setup-1.5.0.exe`** | Standard NSIS Installer | Most users — creates Start Menu & Desktop shortcuts, registers uninstaller, and supports **automatic in-app updates** from Settings. |
+| **`PulseDeck-1.5.0-portable.exe`** | Portable Executable | Running off a USB drive or without installing to Windows (checks for updates and opens the download link in your browser). |
 
 > **Windows SmartScreen Bypass:** Because PulseDeck is currently unsigned, Windows Defender SmartScreen may show *"Windows protected your PC"* the first time you run the installer. Click **More info** → **Run anyway** to continue.
 
@@ -21,8 +21,8 @@ PulseDeck ships prebuilt packages for **Windows (x64)**, **macOS (Apple Silicon 
 
 | File | Architecture |
 |---|---|
-| **`PulseDeck-1.3.0-mac-arm64.dmg`** (or `.zip`) | Apple Silicon (**M1 / M2 / M3 / M4**) |
-| **`PulseDeck-1.3.0-mac-x64.dmg`** (or `.zip`) | **Intel** Macs |
+| **`PulseDeck-1.5.0-mac-arm64.dmg`** (or `.zip`) | Apple Silicon (**M1 / M2 / M3 / M4**) |
+| **`PulseDeck-1.5.0-mac-x64.dmg`** (or `.zip`) | **Intel** Macs |
 
 1. Open the `.dmg` file matching your Mac and drag **PulseDeck** into **Applications**.
 2. > **macOS Gatekeeper Bypass:** Because builds are currently unsigned and not notarized with an Apple Developer ID, macOS may block opening PulseDeck on first launch. Either:
@@ -38,9 +38,9 @@ PulseDeck ships prebuilt packages for **Windows (x64)**, **macOS (Apple Silicon 
 
 | File | Format | Best For |
 |---|---|---|
-| **`PulseDeck-1.3.0-linux-x86_64.AppImage`** | Universal AppImage | All major Linux distributions (Arch, Ubuntu, Fedora, Mint, openSUSE, etc.) — no root required and supports **automatic in-app updates** via Settings. |
-| **`PulseDeck-1.3.0-linux-amd64.deb`** | Debian / Ubuntu Package | Ubuntu, Debian, Linux Mint, Pop!_OS — integrates into your system launcher and package manager. |
-| **`PulseDeck-1.3.0-linux-x86_64.rpm`** | RPM Package | Fedora, RHEL, Nobara, openSUSE — integrates into your system launcher and package manager. |
+| **`PulseDeck-1.5.0-linux-x86_64.AppImage`** | Universal AppImage | All major Linux distributions (Arch, Ubuntu, Fedora, Mint, openSUSE, etc.) — no root required and supports **automatic in-app updates** via Settings. |
+| **`PulseDeck-1.5.0-linux-amd64.deb`** | Debian / Ubuntu Package | Ubuntu, Debian, Linux Mint, Pop!_OS — integrates into your system launcher and package manager. |
+| **`PulseDeck-1.5.0-linux-x86_64.rpm`** | RPM Package | Fedora, RHEL, Nobara, openSUSE — integrates into your system launcher and package manager. |
 
 - **Run the AppImage:**
   ```bash
