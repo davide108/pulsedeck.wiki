@@ -7,8 +7,8 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
 ## Settings Sections
 
 1. **Software Updates**
-   - Displays your installed PulseDeck version (e.g., `v1.2.0`) and checks GitHub Releases for newer versions.
-   - One-click **Check for Updates**, in-app **Download & Install** / **Restart & Install** (Windows NSIS installer builds), or direct platform release links (macOS & Portable).
+   - Displays your installed PulseDeck version (e.g., `v1.6.0`) and checks GitHub Releases for newer versions.
+   - One-click **Check for Updates**, in-app **Download & Install** / **Restart & Install** (Windows NSIS installer and Linux AppImage / `.deb` / `.rpm` builds), or direct platform release links (macOS & Windows Portable).
    - Toggle **Check for Updates Automatically on Startup**.
 2. **Playback & Transport**
    - **Shuffle (Random Order)** (`S`)
@@ -23,6 +23,9 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
    - **Manual Override Crossfade Speed** (crossfade time when clicking a new song mid-mix)
    - **Early Skip Learning Threshold** (`10s`, `15s`, `20s`, or `30s`)
 4. **Audio Output & DSP**
+   - **Main Audio Output Device** (`setSinkId`) — select your primary speakers or audio interface (with **Refresh** button)
+   - **Headphone Cue (Pre-Fade Listen) Device** (`setSinkId`) — route PFL-cued decks in DJ Booth to a separate device (e.g., USB headphones) independently of the main speakers
+   - **Headphone Cue Volume** — independent slider for PFL cue monitoring level
    - **ReplayGain Loudness Normalization** (targets `-14 dBFS`)
    - **Master Safety Limiter** (`DynamicsCompressorNode` peak protection)
    - **Master Volume** slider & Mute toggle
@@ -60,6 +63,8 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
 | `M` | Mute / Unmute audio |
 | `←` / `→` | Seek backward / forward (`Shift + ← / →` seeks `3x` farther) |
 | `↑` / `↓` | Volume up / down (`±5%`) |
+| `1` – `4` | Set or jump to Hot Cue 1–4 on active deck |
+| `Shift + 1` – `4` | Clear Hot Cue 1–4 on active deck |
 | `L` | Toggle Lyrics view |
 | `I` | Open Track Info & Metadata Editor for active track |
 | `F` or `Ctrl + F` (`⌘ + F`) | Focus library search input |

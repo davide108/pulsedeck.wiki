@@ -43,6 +43,28 @@ Turn PulseDeck into a live **social jukebox & crowd-voting DJ room** over your l
 
 ---
 
+## Standalone Party TV Window & Karaoke Lyrics
+
+Launch **Party TV** from the **Party** tab (**Open TV Window**) or the **`TV`** button in the DJ Booth header to open a dedicated, movable display window built for a TV, projector, or second monitor—while keeping **Deck A / B**, the **Pending Requests** inbox, and all host moderation controls visible in the main PulseDeck window:
+
+- **Auto Secondary Display Placement:** When a second monitor or TV is connected, the Party TV window automatically opens centered on that secondary screen (use the top-right **Fullscreen** button or drag it anytime).
+- **Live Visuals & Queue Info:** Shows large album artwork, a live spectrum visualizer synced over IPC, dynamic album-art theming, the top 3 upvoted **Up Next** tracks (with `@requester` badges and vote counts), and the scannable **QR code + PIN**.
+- **Karaoke Lyrics Tab (`L`):** Switch to **Lyrics** inside the TV window (or press **`L`**) to follow real-time synced karaoke lines with click-to-seek and auto-scroll.
+- **Hover Transport Controls:** Move the pointer over the bottom of the TV window to Play/Pause, scrub, or trigger Mix Next directly from the TV window (`Esc` or **Close TV** closes it cleanly, and stopping Party Mode closes it automatically).
+
+---
+
+## Per-Party Session Recap
+
+When you click **Stop Party**, PulseDeck generates a **Party Session Recap** card summarizing the night:
+- Session duration and total unique guests
+- Requests played & total crowd upvotes
+- **Top Requested Artist** and **Most-Upvoted Track**
+
+You can also reopen the latest session recap anytime from the Party Mode panel.
+
+---
+
 ## Optional Missing-Song Downloads (`spotdl` / `yt-dlp`)
 
 PulseDeck **never bundles** external downloaders. When a guest requests a track not in your local library (or pastes a Spotify/YouTube link):

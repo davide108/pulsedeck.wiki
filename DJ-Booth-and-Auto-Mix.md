@@ -16,7 +16,7 @@ Access **DJ Booth** directly from the **DJ Engine → DJ Booth** item in the lef
 
 ## Loading Tracks: Drag & Drop + Whole Library Browser
 
-The right-hand panel in the DJ Booth has two tabs:
+The right-hand panel in the DJ Booth has three tabs:
 
 1. **`Up Next`** — Shows the upcoming harmonic Auto-Mix queue, anchor track, lock/reorder/reroll/remove buttons, and source scope (**Library**, **Liked**, **Folder**, or **Playlist**).
 2. **`Library`** — Displays your **entire music library** right inside the DJ Booth with:
@@ -24,6 +24,7 @@ The right-hand panel in the DJ Booth has two tabs:
    - Quick **Sort** (`Title`, `BPM`, `Key`, `Energy`, `Recently Added`) with ascending/descending toggle.
    - **`A` / `B` Quick-Load Buttons** on every row to load a track straight onto Deck A or Deck B.
    - **`+ Queue` Button** to insert and lock a track into your Auto-Mix queue.
+3. **`Party`** — Start or manage **Party Mode (LAN Crowd DJ)**, inspect incoming guest requests, and launch the standalone **Party TV Window**.
 
 ### Drag & Drop onto Decks
 Grab any track row from either **`Up Next`** or **`Library`** and drop it directly onto **Deck A** or **Deck B**. Dropping a track loads and decodes it onto that deck immediately without interrupting playback on the opposite deck.
@@ -57,6 +58,16 @@ Both **Deck A** and **Deck B** run independent audio chains and transport contro
 At the bottom of the DJ Booth:
 - Drag the **Crossfader** smoothly between **Deck A** (`0%`) and **Deck B** (`100%`) using equal-power cosine/sine gain curves, or click **`A`**, **`50/50`**, or **`B`** for instant snaps.
 - Displays the live **Active Output Deck** and real-time **Camelot Harmonic Compatibility** label between Deck A and Deck B (e.g., *Exact Match*, *Adjacent (+1)*, *Relative Major/Minor*).
+
+### Hot Cues (1–4) & Saved Beatgrids
+
+- **Color-Coded Hot Cues (1–4):** Each deck provides 4 Hot Cue pads persisted per track in SQLite (`1`–`4`). Click an empty pad (or press `1`–`4` on the active deck) to save the current playback position, tap a filled pad (or press `1`–`4`) to jump instantly, and right-click a pad (or press `Shift + 1`–`4`) to clear it.
+- **Saved Beatgrids:** Deck waveforms display persistent BPM beatgrid markers aligned to the track's beat phase. Use the deck beatgrid nudge controls (`-` / `+` / reset) to shift and persist the beatgrid offset in SQLite for tighter manual mixing and loop alignment.
+
+### Headphone Cue (Pre-Fade Listen / PFL)
+
+- Select a dedicated **Headphone Cue (Pre-Fade Listen) Device** (e.g., USB headphones) in **Settings → Audio Output & DSP** while keeping your **Main Audio Output Device** on your speakers.
+- Toggle the **`PFL` / Headphone Cue** button on **Deck A** or **Deck B** to audition and beatmatch a standby deck privately in your headphones—pre-crossfader—and adjust **Headphone Cue Volume** independently of the master volume.
 
 ---
 
