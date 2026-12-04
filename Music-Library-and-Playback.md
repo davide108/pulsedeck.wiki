@@ -44,6 +44,7 @@ You can also toggle individual watched folders **Active / Disabled** in **Manage
   - **Most Played** — Top tracks ordered by recorded play count.
   - **High Energy** — Tracks scoring high on DSP loudness + rhythmic punch (`energy >= 0.65`).
 - **Custom Playlists:** Create playlists from the sidebar (**+ New**), add tracks via right-click context menu, reorder playlist order cleanly, and rename or delete playlists at any time.
+- **Wi-Fi Playlist Sync (Send to Mobile):** Click **Send to Mobile** on any custom Playlist or **Liked Songs** to spin up a local QR + 4-digit PIN transfer server (`http://<lan-ip>:4546`) for **PulseDeck Mobile**, streaming the ordered track list, missing audio files, and cover artwork over local Wi-Fi with live transfer progress.
 
 ---
 
