@@ -7,7 +7,7 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
 ## Settings Sections
 
 1. **Software Updates**
-   - Displays your installed PulseDeck version (e.g., `v1.6.1`) and checks GitHub Releases for newer versions.
+   - Displays your installed PulseDeck version (e.g., `v1.6.2`) and checks GitHub Releases for newer versions.
    - One-click **Check for Updates**, in-app **Download & Install** / **Restart & Install** (Windows NSIS installer and Linux AppImage / `.deb` / `.rpm` builds), or direct platform release links (macOS & Windows Portable).
    - Toggle **Check for Updates Automatically on Startup**.
 2. **Playback & Transport**
