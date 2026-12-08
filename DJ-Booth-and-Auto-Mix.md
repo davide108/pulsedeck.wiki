@@ -69,6 +69,10 @@ At the bottom of the DJ Booth:
 - Select a dedicated **Headphone Cue (Pre-Fade Listen) Device** (e.g., USB headphones) in **Settings → Audio Output & DSP** while keeping your **Main Audio Output Device** on your speakers.
 - Toggle the **`PFL` / Headphone Cue** button on **Deck A** or **Deck B** to audition and beatmatch a standby deck privately in your headphones—pre-crossfader—and adjust **Headphone Cue Volume** independently of the master volume.
 
+### Customizing Deck Color Pairings
+
+Switch between 4 hardware-inspired **Deck A / Deck B** color pairings anytime in **Settings → Appearance & Interface**: **Warm Amber + Crisp Teal** (default), **Cobalt Blue + Coral Red**, **Copper Orange + Ice Steel**, and **Emerald + Sunset Gold**.
+
 ---
 
 ## How Auto-Mix Harmonic Scoring Works

@@ -45,6 +45,10 @@ Turn PulseDeck into a live **social jukebox & crowd-voting DJ room** over your l
 
 ## Standalone Party TV Window & Karaoke Lyrics
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/davide108/pulsedeck/main/docs/screenshots/party-tv.png" alt="PulseDeck Party TV Window" width="820" />
+</p>
+
 Launch **Party TV** from the **Party** tab (**Open TV Window**) or the **`TV`** button in the DJ Booth header to open a dedicated, movable display window built for a TV, projector, or second monitor—while keeping **Deck A / B**, the **Pending Requests** inbox, and all host moderation controls visible in the main PulseDeck window:
 
 - **Auto Secondary Display Placement:** When a second monitor or TV is connected, the Party TV window automatically opens centered on that secondary screen (use the top-right **Fullscreen** button or drag it anytime).

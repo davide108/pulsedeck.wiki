@@ -7,7 +7,7 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
 ## Settings Sections
 
 1. **Software Updates**
-   - Displays your installed PulseDeck version (e.g., `v1.7.0`) and checks GitHub Releases for newer versions.
+   - Displays your installed PulseDeck version (e.g., `v1.8.0`) and checks GitHub Releases for newer versions.
    - One-click **Check for Updates**, in-app **Download & Install** / **Restart & Install** (Windows NSIS installer and Linux AppImage / `.deb` / `.rpm` builds), or direct platform release links (macOS & Windows Portable).
    - Toggle **Check for Updates Automatically on Startup**.
 2. **Playback & Transport**
@@ -43,6 +43,11 @@ Press **`Ctrl + ,`** (Windows) or **`⌘ + ,`** (macOS), or click **Settings** a
      - **Sunset Amber** (`#F59E0B` / `#FB7185`)
      - **Crimson Rose** (`#F43F5E` / `#FB923C`)
      - **Violet Glow** (`#A855F7` / `#EC4899`)
+   - **DJ Booth Deck Color Pairing** — choose between 4 hardware-inspired Deck A / Deck B color pairings:
+     - **Warm Amber + Crisp Teal** (`#F59E0B` / `#14B8A6`, default)
+     - **Cobalt Blue + Coral Red** (`#3B82F6` / `#F43F5E`)
+     - **Copper Orange + Ice Steel** (`#FB923C` / `#38BDF8`)
+     - **Emerald + Sunset Gold** (`#10B981` / `#FBBF24`)
    - **Show Intro / Outro Cue Markers on Waveforms** toggle
    - **Compact Sidebar** (icon-only collapsible sidebar)
    - **Performance / Reduced Effects Mode** — replaces `backdrop-filter` glass blur with solid dark surfaces, disables ambient radial gradients, glow shadows, and pulse animations, bypasses dynamic color interpolation loops, and caps the spectrum visualizer to ~30 fps for smoother performance on low-end PCs (PulseDeck also respects OS `prefers-reduced-motion`)
